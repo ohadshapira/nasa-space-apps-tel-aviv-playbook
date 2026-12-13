@@ -8,13 +8,12 @@
 
 האירוע NASA Space Apps Tel Aviv 2026 הובל על ידי המרכז להנדסת חלל (SEC) ו-SpaceTAU בפקולטה להנדסה באוניברסיטת תל אביב, בשיתוף משימת רקיע וקהילת Space Campus IL.
 
-## TL;DR: 4 הקבצים החשובים ביותר
+## TL;DR: 3 הקבצים החשובים ביותר
 הקבצים החשובים ביותר הם:
 
 - [`lessons_learned_2026.md`](1-preparation/playbook/lessons_learned_2026.md): **הלקחים**. מה השתבש ומה הייתי עושה אחרת. מתחילים מכאן.
 - [`playbook/README.md`](1-preparation/playbook/README.md): **המדריך**. כל תשעת השלבים, מהמינוי ועד אחרי הטקס.
-- [`00_overview_timeline.md`](1-preparation/playbook/00_overview_timeline.md): **ציר הזמן**. מה קורה מתי, ומה המספרים הרשמיים של 2026.
-- [`task_list_2026.md`](1-preparation/planning/task_list_2026.md): **רשימת המשימות**. 89 משימות, כל אחת עם תאריך ובעל תפקיד.
+- [`nasa_local_lead_timeline_2026.png`](1-preparation/playbook/nasa_local_lead_timeline_2026.png): **ציר הזמן**. מה קורה מתי, חודש אחר חודש.
 
 ## הרעיון: שימור ידע
 - **לא מתחילים מדף ריק.** מי שמארגן, בכל שנה, מתחיל מה-playbook, מרשימת המשימות ומהתבניות.
@@ -31,7 +30,7 @@
 
 ### 1. הכנה וניהול
 - [`1-preparation/playbook/README.md`](1-preparation/playbook/README.md): המדריך, שלב אחר שלב
-- [`00_overview_timeline.md`](1-preparation/playbook/00_overview_timeline.md): ציר הזמן ואבני הדרך
+- [`nasa_local_lead_timeline_2026.png`](1-preparation/playbook/nasa_local_lead_timeline_2026.png): ציר הזמן ואבני הדרך
 - [`lessons_learned_2026.md`](1-preparation/playbook/lessons_learned_2026.md): לקחים
 - [`decision_log.md`](1-preparation/playbook/decision_log.md): יומן החלטות, [`risk_register.md`](1-preparation/playbook/risk_register.md): מרשם סיכונים, [`handover_questions.md`](1-preparation/playbook/handover_questions.md): שאלות לחפיפה
 - [`1-preparation/README.md`](1-preparation/README.md): **מסע המשתתף** (גרפיקה לפי תאריכים, טפסים ומפגשי הכנה)
