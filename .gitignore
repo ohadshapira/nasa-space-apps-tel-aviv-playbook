@@ -1,0 +1,13 @@
+# Google Drive / Windows
+desktop.ini
+Thumbs.db
+~$*
+.DS_Store
+
+# local work files
+*.tmp
+*.bak
+__pycache__/
+
+# private material must never enter this repo
+private_archive/
